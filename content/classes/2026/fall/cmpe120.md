@@ -57,7 +57,7 @@ For the suggested reading, we will be using these textbooks:
 |      | Thu, Nov 12 | Virtual memory & paging [[blank slides][108]; [slides1][109]; [slides2][110]]                             |                         | [P&H 5.7][21]                            |
 | 13   | Tue, Nov 17 | Virtual memory & paging [[blank slides][111]; [annotated][112]]                                           |                         |                                          |
 |      | Thu, Nov 19 | Virtual memory & paging [[blank slides][113]; [slides1][114]; [slides2][115]]                             | HW5 due                 |                                          |
-| 14   | Tue, Nov 24 | Virtual memory & paging                                                                                   |                         |                                          |
+| 14   | Tue, Nov 24 | Virtual memory & paging [[blank slides][116]; [annotated][117]]                                           |                         |                                          |
 |      | Thu, Nov 26 | NO CLASS - Happy Thanksgiving!                                                                            |                         |                                          |
 | 15   | Tue, Dec 1  | Superscalar, Multicore, SMT; **HW5 quiz**                                                                 |                         | [P&H 4.10][22] [P&H 6.2, 6.4][23]        |
 |      | Thu, Dec 3  | SIMD & GPU architectures & hardware-software codesign                                                     |                         | [P&H 6.3, 6.6][24]                       |
@@ -182,3 +182,5 @@ Many parts of this course are thanks to Leo Porter and Pat Pannuto.
 [113]: /lectures/2026/fall/cmpe120/lecture26-blank.pdf
 [114]: /lectures/2026/fall/cmpe120/lecture26-1030.pdf
 [115]: /lectures/2026/fall/cmpe120/lecture26-0130.pdf
+[116]: /lectures/2026/fall/cmpe120/lecture27-blank.pdf
+[117]: /lectures/2026/fall/cmpe120/lecture27-annot.pdf
