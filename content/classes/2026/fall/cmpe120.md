@@ -59,7 +59,7 @@ For the suggested reading, we will be using these textbooks:
 |      | Thu, Nov 19 | Virtual memory & paging [[blank slides][113]; [slides1][114]; [slides2][115]]                             | HW5 due                 |                                          |
 | 14   | Tue, Nov 24 | Virtual memory & paging [[blank slides][116]; [annotated][117]]                                           |                         |                                          |
 |      | Thu, Nov 26 | NO CLASS - Happy Thanksgiving!                                                                            |                         |                                          |
-| 15   | Tue, Dec 1  | Superscalar, Multicore, SMT; **HW5 quiz**                                                                 |                         | [P&H 4.10][22] [P&H 6.2, 6.4][23]        |
+| 15   | Tue, Dec 1  | Superscalar, Multicore; **HW5 quiz** [[blank slides][118]; [slides1][119]; [slides2][120]]                |                         | [P&H 4.10][22] [P&H 6.2, 6.4][23]        |
 |      | Thu, Dec 3  | SIMD & GPU architectures & hardware-software codesign                                                     |                         | [P&H 6.3, 6.6][24]                       |
 | 16   | Thu, Dec 10 | **FINAL EXAM - SEC 01**                                                                                   |                         |                                          |
 | 17   | Tue, Dec 15 | **FINAL EXAM - SEC 02**                                                                                   |                         |                                          |
@@ -184,3 +184,6 @@ Many parts of this course are thanks to Leo Porter and Pat Pannuto.
 [115]: /lectures/2026/fall/cmpe120/lecture26-0130.pdf
 [116]: /lectures/2026/fall/cmpe120/lecture27-blank.pdf
 [117]: /lectures/2026/fall/cmpe120/lecture27-annot.pdf
+[118]: /lectures/2026/fall/cmpe120/lecture28-blank.pdf
+[119]: /lectures/2026/fall/cmpe120/lecture28-1030.pdf
+[120]: /lectures/2026/fall/cmpe120/lecture28-0130.pdf
