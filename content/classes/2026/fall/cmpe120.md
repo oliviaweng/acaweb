@@ -60,7 +60,7 @@ For the suggested reading, we will be using these textbooks:
 | 14   | Tue, Nov 24 | Virtual memory & paging [[blank slides][116]; [annotated][117]]                                           |                         |                                          |
 |      | Thu, Nov 26 | NO CLASS - Happy Thanksgiving!                                                                            |                         |                                          |
 | 15   | Tue, Dec 1  | Superscalar, Multicore; **HW5 quiz** [[blank slides][118]; [slides1][119]; [slides2][120]]                |                         | [P&H 4.10][22] [P&H 6.2, 6.4][23]        |
-|      | Thu, Dec 3  | SIMD & GPU architectures & hardware-software codesign                                                     |                         | [P&H 6.3, 6.6][24]                       |
+|      | Thu, Dec 3  | Multicore [[blank slides][121]; [slides1][122]; [slides2][123]]                                           |                         | [P&H 6.3, 6.6][24]                       |
 | 16   | Thu, Dec 10 | **FINAL EXAM - SEC 01**                                                                                   |                         |                                          |
 | 17   | Tue, Dec 15 | **FINAL EXAM - SEC 02**                                                                                   |                         |                                          |
 
@@ -187,3 +187,6 @@ Many parts of this course are thanks to Leo Porter and Pat Pannuto.
 [118]: /lectures/2026/fall/cmpe120/lecture28-blank.pdf
 [119]: /lectures/2026/fall/cmpe120/lecture28-1030.pdf
 [120]: /lectures/2026/fall/cmpe120/lecture28-0130.pdf
+[121]: /lectures/2026/fall/cmpe120/lecture29-blank.pdf
+[122]: /lectures/2026/fall/cmpe120/lecture29-1030.pdf
+[123]: /lectures/2026/fall/cmpe120/lecture29-0130.pdf
